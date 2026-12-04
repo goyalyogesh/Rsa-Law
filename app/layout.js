@@ -24,7 +24,7 @@ export default function Layout({ children }) {
     address: { '@type': 'PostalAddress', streetAddress: ADDRESS.street, addressLocality: ADDRESS.city, addressRegion: ADDRESS.region, postalCode: ADDRESS.postal, addressCountry: 'CA' },
     hasMap: MAP_URL,
     areaServed: ['Brampton', 'Mississauga', 'Caledon', 'Peel Region', 'Ontario'].map((name) => ({ '@type': 'AdministrativeArea', name })),
-    employee: { '@type': 'Person', name: 'Sourabh Ahuja', jobTitle: 'Lawyer and Notary Public', image: `${SITE}/sourabh-ahuja.jpg` },
+    employee: { '@type': 'Person', name: 'Sourabh Ahuja', jobTitle: 'Lawyer and Notary Public', image: `${SITE}/sourabh-ahuja.webp` },
     knowsAbout: ['Criminal law', 'Real estate law', 'Immigration law', 'Notary services'],
   };
   return (

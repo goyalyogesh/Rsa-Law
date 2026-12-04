@@ -11,7 +11,7 @@ export default async function WpPage({ slug, portrait, banner, children }) {
       {children}
       <section className="section">
         <div className={portrait ? 'wrap profile' : 'wrap narrow'}>
-          {portrait && <figure className="arch light"><img src="/sourabh-ahuja.jpg" alt="Sourabh Ahuja" width="1140" height="1200" /></figure>}
+          {portrait && <figure className="arch light"><img src="/sourabh-ahuja.webp" alt="Sourabh Ahuja" width="800" height="842" /></figure>}
           <div className="prose" dangerouslySetInnerHTML={{ __html: page.html }} />
         </div>
       </section>

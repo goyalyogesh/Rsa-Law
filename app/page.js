@@ -22,7 +22,7 @@ export default async function Home() {
             <div className="actions"><Link href="/book" className="btn btn-gold">Book an appointment</Link><a href={TEL} className="btn btn-line">Call {PHONE}</a></div>
           </div>
           <figure className="arch rise">
-            <img src="/sourabh-ahuja.jpg" alt="Sourabh Ahuja in a grey suit and red tie" width="1140" height="1200" />
+            <img src="/sourabh-ahuja.webp" alt="Sourabh Ahuja in a grey suit and red tie" width="800" height="842" />
             <figcaption><strong>Sourabh Ahuja</strong>Barristers, Solicitors &amp; Notary Public</figcaption>
           </figure>
         </div>
