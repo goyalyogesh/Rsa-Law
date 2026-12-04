@@ -39,7 +39,7 @@ export default function Layout({ children }) {
             <div><p className="head">Contact</p><p><a href={TEL}>{PHONE}</a><br /><a href={`mailto:${EMAIL}`}>{EMAIL}</a><br /><a href={MAP_URL} target="_blank" rel="noopener noreferrer">{ADDRESS.street}<br />{ADDRESS.city}, {ADDRESS.region} {ADDRESS.postal}</a></p></div>
             <div><p className="head">Pages</p><p><Link href="/services/criminal-law">Criminal law</Link><br /><Link href="/services/real-estate-law">Real estate law</Link><br /><Link href="/services/immigration-law">Immigration law</Link><br /><Link href="/services/notary-services">Notary services</Link><br /><Link href="/criminal-court-zoom-links">Criminal court Zoom links</Link><br /><Link href="/privacy-policy">Privacy Policy</Link><br /><Link href="/terms">Terms and Disclaimer</Link><br /><Link href="/contact">Contact</Link></p></div>
           </div>
-          <div className="wrap legal">© {new Date().getFullYear()} RSA LAW. Information on this website is general and is not legal advice.</div>
+          <div className="wrap legal">© {new Date().getFullYear()} RSA LAW. Information on this website is general and is not legal advice.<br />Website built and maintained by <a href="https://tracheainc.com" target="_blank" rel="noopener nofollow">Trachea Inc.</a></div>
         </footer>
         <div className="float">
           <a href={WHATSAPP} className="float-wa" target="_blank" rel="noopener noreferrer"><Icon name="chat" /><span>WhatsApp</span></a>
