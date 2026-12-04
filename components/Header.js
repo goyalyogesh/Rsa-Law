@@ -20,7 +20,7 @@ export default function Header() {
   return (
     <header className="header">
       <div className="wrap header-row">
-        <Link href="/" className="logo"><img src="/logo-mark.svg" alt="" width="48" height="48" /><span>RSA Law<small>Professional Corporation</small></span></Link>
+        <Link href="/" className="logo"><img src="/logo-mark.svg" alt="" width="48" height="48" /><span>RSA LAW<small>Professional Corporation</small></span></Link>
         <button type="button" className="menu-btn" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}>{open ? 'Close' : 'Menu'}</button>
         <nav id="nav" className={open ? 'nav open' : 'nav'} aria-label="Main">
           {NAV.map(([href, label, items]) => (items ? (

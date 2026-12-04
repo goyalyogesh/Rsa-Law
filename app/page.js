@@ -16,8 +16,8 @@ export default async function Home() {
         <div className="wrap hero-row">
           <div className="rise">
             <p className="eyebrow">Barristers, Solicitors &amp; Notary Public · Ontario</p>
-            <h1>Criminal Defence, Real Estate and Immigration Law</h1>
-            <p className="lead">Charged with an offence, buying or selling a home, or dealing with immigration? RSA Law gives clear, direct advice in Ontario.</p>
+            <h1>Criminal Defence, Real Estate &amp; Immigration Law</h1>
+            <p className="lead">Charged with an offence, buying or selling a home, or dealing with immigration? RSA LAW gives clear, direct advice in Ontario.</p>
             <div className="actions"><Link href="/book" className="btn btn-gold">Book an appointment</Link><a href={TEL} className="btn btn-line">Call {PHONE}</a></div>
           </div>
           <figure className="arch rise">
@@ -73,7 +73,7 @@ export default async function Home() {
       <section className="section">
         <div className="wrap narrow">
           <h2>Meet your lawyer</h2>
-          <p>Sourabh Ahuja is a lawyer and Notary Public in Ontario. At RSA Law you get plain-language explanations, careful preparation and regular updates on your file.</p>
+          <p>Sourabh Ahuja is a lawyer and Notary Public in Ontario. At RSA LAW you get plain-language explanations, careful preparation and regular updates on your file.</p>
           <p><Link href="/about">Read the profile</Link></p>
         </div>
       </section>

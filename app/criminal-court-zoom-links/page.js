@@ -2,7 +2,7 @@ import { TitleBand, BookBanner } from '@/components/Blocks';
 import { ROOMS, OFFICIAL, ZOOM_UPDATED } from '@/lib/zoom';
 
 export const metadata = {
-  title: 'Brampton Criminal Court Zoom Links | RSA Law',
+  title: 'Brampton Criminal Court Zoom Links | RSA LAW',
   description: 'Zoom meeting IDs, passcodes and links for criminal courtrooms at the Brampton Ontario Court of Justice.',
   alternates: { canonical: '/criminal-court-zoom-links' },
 };

@@ -2,7 +2,7 @@ import { getPosts } from '@/lib/data';
 import { TitleBand, PostCards } from '@/components/Blocks';
 
 export const dynamic = 'force-dynamic';
-export const metadata = { title: 'Blog | RSA Law', description: 'General information on criminal, real estate and immigration law from RSA Law.', alternates: { canonical: '/blog' } };
+export const metadata = { title: 'Blog | RSA LAW', description: 'General information on criminal, real estate and immigration law from RSA LAW.', alternates: { canonical: '/blog' } };
 
 export default async function Blog() {
   const posts = await getPosts();
