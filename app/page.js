@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { getPosts, PHONE, TEL, PRACTICE } from '@/lib/data';
 import { PostCards, BookBanner, FORM_ID, formAction } from '@/components/Blocks';
 import RequestForm from '@/components/RequestForm';
+import Icon from '@/components/Icon';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { alternates: { canonical: '/' } };
@@ -15,9 +16,9 @@ export default async function Home() {
       <section className="hero">
         <div className="wrap hero-row">
           <div className="rise">
-            <p className="eyebrow">Barristers, Solicitors &amp; Notary Public · Ontario</p>
+            <p className="eyebrow">Barristers, Solicitors &amp; Notary Public · Brampton</p>
             <h1>Criminal Defence, Real Estate &amp; Immigration Law</h1>
-            <p className="lead">Charged with an offence, buying or selling a home, or dealing with immigration? RSA LAW gives clear, direct advice in Ontario.</p>
+            <p className="lead">Charged with an offence, buying or selling a home, or dealing with immigration? RSA LAW gives clear, direct advice in Brampton, Peel Region and across Ontario.</p>
             <div className="actions"><Link href="/book" className="btn btn-gold">Book an appointment</Link><a href={TEL} className="btn btn-line">Call {PHONE}</a></div>
           </div>
           <figure className="arch rise">
@@ -30,20 +31,22 @@ export default async function Home() {
       <section className="section">
         <div className="wrap">
           <p className="eyebrow dark">Practice areas</p>
-          <h2>How we can help</h2>
+          <h2>Legal services in Brampton</h2>
           <ul className="grid three">
             {PRACTICE.map((area) => (
-              <li key={area.id} className="card service">
+              <li key={area.id} className="card service reveal">
+                <Icon name={area.icon} />
                 <h3>{area.title}</h3>
                 <p>{area.intro}</p>
                 <ul>{area.items.map((item) => <li key={item}>{item}</li>)}</ul>
-                <Link href={`/services#${area.id}`}>More about {area.title.toLowerCase()}</Link>
+                <Link href={`/services/${area.slug}`}>More about {area.title.toLowerCase()}</Link>
               </li>
             ))}
           </ul>
-          <div className="card notary">
+          <div className="card notary reveal">
+            <Icon name="stamp" />
             <div>
-              <h3>Notary services</h3>
+              <h3><Link href="/services/notary-services">Notary services</Link></h3>
               <p>Affidavits and statutory declarations, certified true copies, witnessing signatures, and travel consent and invitation letters.</p>
             </div>
             <Link href="/book" className="btn btn-gold">Book a notary visit</Link>
@@ -66,14 +69,14 @@ export default async function Home() {
       <section className="section white">
         <div className="wrap">
           <h2>How it works</h2>
-          <ol className="grid three steps">{STEPS.map(([t, b]) => <li key={t}><h3>{t}</h3><p>{b}</p></li>)}</ol>
+          <ol className="grid three steps">{STEPS.map(([t, b]) => <li key={t} className="reveal"><h3>{t}</h3><p>{b}</p></li>)}</ol>
         </div>
       </section>
 
       <section className="section">
         <div className="wrap narrow">
           <h2>Meet your lawyer</h2>
-          <p>Sourabh Ahuja is a lawyer and Notary Public in Ontario. At RSA LAW you get plain-language explanations, careful preparation and regular updates on your file.</p>
+          <p>Sourabh Ahuja is a lawyer and Notary Public in Brampton, Ontario. At RSA LAW you get plain-language explanations, careful preparation and regular updates on your file.</p>
           <p><Link href="/about">Read the profile</Link></p>
         </div>
       </section>
