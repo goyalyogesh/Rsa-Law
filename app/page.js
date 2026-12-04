@@ -15,14 +15,14 @@ export default async function Home() {
       <section className="hero">
         <div className="wrap hero-row">
           <div className="rise">
-            <p className="eyebrow">Barrister, Solicitor &amp; Notary Public · Ontario</p>
-            <h1>Criminal defence, real estate and immigration law</h1>
+            <p className="eyebrow">Barristers, Solicitors &amp; Notary Public · Ontario</p>
+            <h1>Criminal Defence, Real Estate and Immigration Law</h1>
             <p className="lead">Charged with an offence, buying or selling a home, or dealing with immigration? RSA Law gives clear, direct advice in Ontario.</p>
             <div className="actions"><Link href="/book" className="btn btn-gold">Book an appointment</Link><a href={TEL} className="btn btn-line">Call {PHONE}</a></div>
           </div>
           <figure className="arch rise">
             <img src="/sourabh-ahuja.jpg" alt="Sourabh Ahuja in a grey suit and red tie" width="1140" height="1200" />
-            <figcaption><strong>Sourabh Ahuja</strong>Barrister, Solicitor &amp; Notary Public</figcaption>
+            <figcaption><strong>Sourabh Ahuja</strong>Barristers, Solicitors &amp; Notary Public</figcaption>
           </figure>
         </div>
       </section>
@@ -73,7 +73,7 @@ export default async function Home() {
       <section className="section">
         <div className="wrap narrow">
           <h2>Meet your lawyer</h2>
-          <p>Sourabh Ahuja is a Barrister, Solicitor and Notary Public in Ontario. At RSA Law you get plain-language explanations, careful preparation and regular updates on your file.</p>
+          <p>Sourabh Ahuja is a lawyer and Notary Public in Ontario. At RSA Law you get plain-language explanations, careful preparation and regular updates on your file.</p>
           <p><Link href="/about">Read the profile</Link></p>
         </div>
       </section>

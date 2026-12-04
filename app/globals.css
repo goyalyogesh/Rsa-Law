@@ -24,7 +24,16 @@ a{color:var(--color-link)}
 .header-row{display:flex;align-items:center;justify-content:space-between;min-height:80px;flex-wrap:wrap}
 .logo img{width:48px;height:48px}
 .logo{display:flex;align-items:center;gap:8px;font:700 1.625rem var(--font-display);color:var(--color-on-primary);text-decoration:none;white-space:nowrap}
+.logo span{display:flex;flex-direction:column;line-height:1}
+.logo small{margin-top:4px;font:600 .625rem/1.2 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-2)}
 .nav{display:flex;align-items:center;gap:32px}
+.drop{position:relative}
+.drop-btn{background:none;border:0;border-bottom:2px solid transparent;padding:8px 0;font:inherit;color:var(--color-on-primary);cursor:pointer;white-space:nowrap}
+.drop-btn::after{content:"";display:inline-block;margin-left:8px;vertical-align:middle;border:4px solid transparent;border-top-color:currentColor;border-bottom-width:0}
+.drop-btn:hover,.drop-btn.active{border-bottom-color:var(--color-accent-1)}
+.drop-menu{display:none;position:absolute;top:100%;left:-16px;flex-direction:column;padding:8px 16px;background:var(--color-primary);border:1px solid var(--color-accent-1);border-radius:8px;box-shadow:var(--shadow-hover)}
+.drop.open .drop-menu{display:flex}
+@media(hover:hover) and (min-width:1024px){.drop:hover .drop-menu{display:flex}}
 .nav a:not(.btn){color:var(--color-on-primary);text-decoration:none;white-space:nowrap;padding:8px 0;border-bottom:2px solid transparent}
 .nav a:not(.btn):hover,.nav a[aria-current]{border-bottom-color:var(--color-accent-1)}
 .menu-btn{display:none;min-height:48px;padding:0 16px;background:none;border:1px solid var(--color-accent-1);border-radius:8px;color:var(--color-on-primary);font:600 1rem var(--font-body)}
@@ -70,12 +79,21 @@ a{color:var(--color-link)}
 .brand{font:700 2rem var(--font-display);color:var(--color-accent-2);margin:0}.head{font-weight:700;color:var(--color-on-primary)}
 .legal{margin-top:32px;font-size:.875rem}
 .mobile-bar{display:none}
+.warn{margin:0;padding:16px 24px;background:var(--color-surface);border:1px solid var(--color-line);border-left:4px solid var(--color-accent-1);border-radius:8px}
+.court{margin-top:64px}.court h2{margin-bottom:8px}.court p{margin:0 0 16px}
+.table-scroll{overflow-x:auto;background:var(--color-surface);border:1px solid var(--color-line);border-radius:8px}
+.court table{width:100%;border-collapse:collapse;font-size:1rem;text-align:left}
+.court th,.court td{padding:12px 16px;border-bottom:1px solid var(--color-line);vertical-align:top;text-align:left}
+.court thead th{background:var(--color-primary);color:var(--color-on-primary);white-space:nowrap}
+.court tbody th{font-weight:600}.nowrap{white-space:nowrap}
 .rise{animation:rise .8s ease both}
 @keyframes rise{from{transform:translateY(16px)}to{transform:none}}
 @media(max-width:1023px){
 .menu-btn{display:block}
 .nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:8px;padding-bottom:16px}
 .nav.open{display:flex}
+.drop-btn{width:100%;text-align:left}
+.drop-menu{position:static;border:0;border-left:1px solid var(--color-accent-1);border-radius:0;box-shadow:none;margin-left:8px;padding:0 16px}
 .hero-row,.profile,.urgent{grid-template-columns:1fr}
 .three{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -84,6 +102,12 @@ a{color:var(--color-link)}
 .section,.hero{padding:64px 0}
 .form{padding:24px 16px}
 .actions .btn{width:100%}
+.court thead{position:absolute;left:-9999px}
+.court table,.court tbody,.court tr,.court tbody th,.court td{display:block}
+.court tr{padding:12px 0;border-bottom:1px solid var(--color-line)}
+.court tbody th,.court td{border:0;padding:2px 16px}
+.court td{display:flex;justify-content:space-between;gap:16px;text-align:right}
+.court td::before{content:attr(data-label);color:var(--color-muted);text-align:left;white-space:nowrap}
 body{padding-bottom:64px}
 .mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:10;border-top:1px solid var(--color-accent-1)}
 .mobile-bar a{min-height:64px;display:flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none;background:var(--color-primary);color:var(--color-on-primary)}
