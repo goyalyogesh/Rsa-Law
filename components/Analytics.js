@@ -1,7 +1,7 @@
 import Script from 'next/script';
 import { GA_ID } from '@/lib/data';
 
-// Google Analytics loads only once GA_ID is filled in. Update the Privacy Policy at the same time.
+// Google Analytics loads when GA_ID is set. Keep the Privacy Policy in step with it.
 export default function Analytics() {
   if (!GA_ID) return null;
   return (
